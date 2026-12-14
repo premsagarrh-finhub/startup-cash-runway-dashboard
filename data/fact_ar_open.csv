@@ -1,0 +1,75 @@
+invoice_id,customer,invoice_date,due_date,amount,billing,days_overdue,ageing_bucket,status,expected_payment_date
+INV-5073,Pennine Transport,2026-08-05,2026-09-04,485.9,Monthly,87,61-90,Doubtful - escalate,
+INV-5065,Thames Express,2026-08-07,2026-09-06,1165.69,Annual,85,61-90,Doubtful - escalate,
+INV-5068,Kestrel Freight,2026-08-07,2026-09-06,532.66,Monthly,85,61-90,Doubtful - escalate,
+INV-5069,Kestrel Freight,2026-08-07,2026-09-06,937.11,Monthly,85,61-90,Doubtful - escalate,
+INV-5072,Fenland Distribution,2026-08-07,2026-09-06,829.74,Monthly,85,61-90,Doubtful - escalate,
+INV-5071,Fenland Couriers,2026-08-11,2026-09-10,596.55,Monthly,81,61-90,Doubtful - escalate,
+INV-5066,Fenland Parcels,2026-08-13,2026-09-12,459.97,Annual,79,61-90,Doubtful - escalate,
+INV-5064,Pennine Transport,2026-08-17,2026-09-16,494.44,Monthly,75,61-90,Doubtful - escalate,
+INV-5067,Kestrel Freight,2026-08-20,2026-09-19,518.86,Monthly,72,61-90,Doubtful - escalate,
+INV-5070,Fenland Distribution,2026-08-24,2026-09-23,578.08,Monthly,68,61-90,Doubtful - escalate,
+INV-5074,Fenland Couriers,2026-08-24,2026-09-23,1029.85,Monthly,68,61-90,Doubtful - escalate,
+INV-5053,Kestrel Freight,2026-09-01,2026-10-01,148.66,Annual,60,31-60,Overdue - chase,2026-12-08
+INV-5063,Thames Couriers,2026-09-01,2026-10-01,162.46,Monthly,60,31-60,Overdue - chase,2026-12-08
+INV-5056,Clyde Fleet,2026-09-03,2026-10-03,214.7,Monthly,58,31-60,Overdue - chase,2026-12-17
+INV-5050,Kestrel Parcels,2026-09-05,2026-10-05,437.82,Monthly,56,31-60,Overdue - chase,2027-01-21
+INV-5060,Clyde Fleet,2026-09-05,2026-10-05,314.47,Monthly,56,31-60,Overdue - chase,2026-12-07
+INV-5062,Pennine Transport,2026-09-07,2026-10-07,115.74,Annual,54,31-60,Overdue - chase,2026-12-18
+INV-5059,Kestrel Parcels,2026-09-08,2026-10-08,172.52,Annual,53,31-60,Overdue - chase,2027-01-04
+INV-5048,Kestrel Freight,2026-09-09,2026-10-09,153.95,Monthly,52,31-60,Overdue - chase,2026-12-07
+INV-5049,Fenland Haulage,2026-09-13,2026-10-13,22969.72,Monthly,48,31-60,Overdue - chase,2026-12-14
+INV-5055,Kestrel Freight,2026-09-13,2026-10-13,177.64,Monthly,48,31-60,Overdue - chase,2026-12-04
+INV-5051,Thames Couriers,2026-09-16,2026-10-16,163.29,Monthly,45,31-60,Overdue - chase,2026-12-10
+INV-5061,Harbour Parcels,2026-09-16,2026-10-16,173.2,Monthly,45,31-60,Overdue - chase,2027-01-11
+INV-5052,Harbour Parcels,2026-09-18,2026-10-18,210.02,Monthly,43,31-60,Overdue - chase,2027-01-25
+INV-5054,Fenland Parcels,2026-09-18,2026-10-18,389.16,Monthly,43,31-60,Overdue - chase,2026-12-21
+INV-5057,Pennine Transport,2026-09-18,2026-10-18,251.01,Annual,43,31-60,Overdue - chase,2026-12-24
+INV-5058,Harbour Parcels,2026-09-26,2026-10-26,148.55,Annual,35,31-60,Overdue - chase,2026-12-14
+INV-5044,Coastal Deliveries,2026-10-01,2026-10-31,3354.07,Monthly,30,1-30,Overdue,2026-12-15
+INV-5029,Thames Express,2026-10-08,2026-11-07,4345.4,Monthly,23,1-30,Overdue,2027-01-14
+INV-5038,Orbit Fleet,2026-10-08,2026-11-07,3031.98,Annual,23,1-30,Overdue,2027-01-11
+INV-5039,Harbour Transport,2026-10-10,2026-11-09,2360.45,Monthly,21,1-30,Overdue,2026-12-07
+INV-5036,Peak Parcels,2026-10-11,2026-11-10,1793.36,Monthly,20,1-30,Overdue,2027-01-18
+INV-5032,Harbour Transport,2026-10-14,2026-11-13,2382.99,Annual,17,1-30,Overdue,2027-01-12
+INV-5043,Thames Logistics,2026-10-14,2026-11-13,11910.11,Monthly,17,1-30,Overdue,2027-01-25
+INV-5045,Kestrel Parcels,2026-10-14,2026-11-13,1874.12,Monthly,17,1-30,Overdue,2027-01-14
+INV-5033,Kestrel Freight,2026-10-15,2026-11-14,1656.72,Annual,16,1-30,Overdue,2027-01-25
+INV-5042,Fenland Couriers,2026-10-15,2026-11-14,4565.85,Monthly,16,1-30,Overdue,2026-12-14
+INV-5041,Meridian Transport,2026-10-17,2026-11-16,3172.13,Monthly,14,1-30,Overdue,2026-12-14
+INV-5030,Meridian Transport,2026-10-18,2026-11-17,1650.79,Monthly,13,1-30,Overdue,2027-01-21
+INV-5035,Clyde Haulage,2026-10-18,2026-11-17,1932.06,Monthly,13,1-30,Overdue,2027-01-20
+INV-5046,Thames Express,2026-10-18,2026-11-17,2440.21,Monthly,13,1-30,Overdue,2026-12-07
+INV-5034,Clyde Deliveries,2026-10-21,2026-11-20,4930.53,Monthly,10,1-30,Overdue,2027-01-22
+INV-5028,North Haulage,2026-10-23,2026-11-22,2054.91,Monthly,8,1-30,Overdue,2026-12-14
+INV-5040,Fenland Fleet,2026-10-23,2026-11-22,3035.99,Monthly,8,1-30,Overdue,2027-01-26
+INV-5037,Harbour Parcels,2026-10-24,2026-11-23,1680.75,Monthly,7,1-30,Overdue,2027-01-12
+INV-5027,Fenland Parcels,2026-10-25,2026-11-24,2766.33,Annual,6,1-30,Overdue,2027-01-07
+INV-5031,Highland Distribution,2026-10-26,2026-11-25,1786.88,Monthly,5,1-30,Overdue,2026-12-18
+INV-5047,Metro Express,2026-10-26,2026-11-25,1844.53,Monthly,5,1-30,Overdue,2026-12-14
+INV-5005,Clyde Express,2026-11-01,2026-12-01,2116.95,Monthly,0,Current,Not yet due,2027-01-04
+INV-5008,Fenland Fleet,2026-11-01,2026-12-01,1964.88,Monthly,0,Current,Not yet due,2026-12-18
+INV-5018,Meridian Transport,2026-11-02,2026-12-02,1563.28,Monthly,0,Current,Not yet due,2027-01-25
+INV-5024,Severn Haulage,2026-11-03,2026-12-03,1737.95,Monthly,0,Current,Not yet due,2026-12-08
+INV-5006,Arrow Parcels,2026-11-04,2026-12-04,3878.91,Annual,0,Current,Not yet due,2026-12-21
+INV-5009,North Logistics,2026-11-05,2026-12-05,2460.62,Monthly,0,Current,Not yet due,2027-01-12
+INV-5017,Kestrel Freight,2026-11-05,2026-12-05,3189.07,Annual,0,Current,Not yet due,2026-12-07
+INV-5010,Summit Distribution,2026-11-06,2026-12-06,4288.43,Monthly,0,Current,Not yet due,2026-12-23
+INV-5019,Summit Fleet,2026-11-06,2026-12-06,1695.81,Monthly,0,Current,Not yet due,2026-12-03
+INV-5013,North Couriers,2026-11-09,2026-12-09,3894.54,Monthly,0,Current,Not yet due,2026-12-21
+INV-5012,North Freight,2026-11-11,2026-12-11,1891.72,Annual,0,Current,Not yet due,2026-12-02
+INV-5016,Vale Logistics,2026-11-11,2026-12-11,2440.5,Monthly,0,Current,Not yet due,2026-12-08
+INV-5023,Metro Express,2026-11-11,2026-12-11,967.98,Annual,0,Current,Not yet due,2026-12-18
+INV-5001,Coastal Freight,2026-11-13,2026-12-13,1167.94,Annual,0,Current,Not yet due,2026-12-07
+INV-5015,Orbit Fleet,2026-11-13,2026-12-13,1287.38,Monthly,0,Current,Not yet due,2026-12-08
+INV-5014,Granite Distribution,2026-11-14,2026-12-14,3305.76,Monthly,0,Current,Not yet due,2027-01-20
+INV-5021,Orbit Fleet,2026-11-14,2026-12-14,1586.29,Annual,0,Current,Not yet due,2026-12-29
+INV-5002,Metro Fleet,2026-11-15,2026-12-15,90846.77,Monthly,0,Current,Not yet due,2026-12-15
+INV-5011,North Couriers,2026-11-15,2026-12-15,1204.68,Annual,0,Current,Not yet due,2027-01-04
+INV-5020,Metro Fleet,2026-11-16,2026-12-16,1241.52,Monthly,0,Current,Not yet due,2026-12-23
+INV-5022,Granite Distribution,2026-11-17,2026-12-17,1651.86,Annual,0,Current,Not yet due,2026-12-14
+INV-5004,North Logistics,2026-11-20,2026-12-20,1505.13,Monthly,0,Current,Not yet due,2026-12-14
+INV-5025,Summit Fleet,2026-11-20,2026-12-20,21027.15,Monthly,0,Current,Not yet due,2027-01-04
+INV-5007,Union Distribution,2026-11-22,2026-12-22,2117.36,Annual,0,Current,Not yet due,2027-01-13
+INV-5026,Metro Express,2026-11-23,2026-12-23,3453.17,Monthly,0,Current,Not yet due,2027-01-04
+INV-5003,Summit Distribution,2026-11-25,2026-12-25,964.75,Monthly,0,Current,Not yet due,2026-12-24

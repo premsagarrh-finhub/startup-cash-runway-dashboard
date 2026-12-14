@@ -1,0 +1,209 @@
+date,week_ending,line,category,amount,counterparty
+2026-12-01,2026-12-04,Customer receipts,Receipts,3151.76,New invoices
+2026-12-01,2026-12-04,Software,Suppliers,-9000.0,SaaS tools
+2026-12-02,2026-12-04,Customer receipts,Receipts,1891.72,North Freight
+2026-12-02,2026-12-04,Customer receipts,Receipts,3151.76,New invoices
+2026-12-03,2026-12-04,Customer receipts,Receipts,1695.81,Summit Fleet
+2026-12-03,2026-12-04,Customer receipts,Receipts,3151.76,New invoices
+2026-12-03,2026-12-04,Hosting & data,Suppliers,-31936.55,Cloud & data providers
+2026-12-04,2026-12-04,Customer receipts,Receipts,177.64,Kestrel Freight
+2026-12-04,2026-12-04,Customer receipts,Receipts,3151.76,New invoices
+2026-12-04,2026-12-04,Supplier payment run,Suppliers,-15896.0,AP run
+2026-12-07,2026-12-11,Customer receipts,Receipts,314.47,Clyde Fleet
+2026-12-07,2026-12-11,Customer receipts,Receipts,153.95,Kestrel Freight
+2026-12-07,2026-12-11,Customer receipts,Receipts,2360.45,Harbour Transport
+2026-12-07,2026-12-11,Customer receipts,Receipts,2440.21,Thames Express
+2026-12-07,2026-12-11,Customer receipts,Receipts,3189.07,Kestrel Freight
+2026-12-07,2026-12-11,Customer receipts,Receipts,1167.94,Coastal Freight
+2026-12-07,2026-12-11,Customer receipts,Receipts,3151.76,New invoices
+2026-12-08,2026-12-11,Customer receipts,Receipts,148.66,Kestrel Freight
+2026-12-08,2026-12-11,Customer receipts,Receipts,162.46,Thames Couriers
+2026-12-08,2026-12-11,Customer receipts,Receipts,1737.95,Severn Haulage
+2026-12-08,2026-12-11,Customer receipts,Receipts,2440.5,Vale Logistics
+2026-12-08,2026-12-11,Customer receipts,Receipts,1287.38,Orbit Fleet
+2026-12-08,2026-12-11,Customer receipts,Receipts,3151.76,New invoices
+2026-12-09,2026-12-11,Customer receipts,Receipts,3151.76,New invoices
+2026-12-10,2026-12-11,Customer receipts,Receipts,163.29,Thames Couriers
+2026-12-10,2026-12-11,Customer receipts,Receipts,3151.76,New invoices
+2026-12-11,2026-12-11,Customer receipts,Receipts,3151.76,New invoices
+2026-12-11,2026-12-11,Supplier payment run,Suppliers,-15896.0,AP run
+2026-12-14,2026-12-18,Customer receipts,Receipts,22969.72,Fenland Haulage
+2026-12-14,2026-12-18,Customer receipts,Receipts,148.55,Harbour Parcels
+2026-12-14,2026-12-18,Customer receipts,Receipts,4565.85,Fenland Couriers
+2026-12-14,2026-12-18,Customer receipts,Receipts,3172.13,Meridian Transport
+2026-12-14,2026-12-18,Customer receipts,Receipts,2054.91,North Haulage
+2026-12-14,2026-12-18,Customer receipts,Receipts,1844.53,Metro Express
+2026-12-14,2026-12-18,Customer receipts,Receipts,1651.86,Granite Distribution
+2026-12-14,2026-12-18,Customer receipts,Receipts,1505.13,North Logistics
+2026-12-14,2026-12-18,Customer receipts,Receipts,3151.76,New invoices
+2026-12-15,2026-12-18,Customer receipts,Receipts,3354.07,Coastal Deliveries
+2026-12-15,2026-12-18,Customer receipts,Receipts,90846.77,Metro Fleet
+2026-12-15,2026-12-18,Customer receipts,Receipts,5042.81,New invoices
+2026-12-16,2026-12-18,Customer receipts,Receipts,5042.81,New invoices
+2026-12-17,2026-12-18,Customer receipts,Receipts,214.7,Clyde Fleet
+2026-12-17,2026-12-18,Customer receipts,Receipts,5042.81,New invoices
+2026-12-18,2026-12-18,Pension,People,-8423.85,Pension provider
+2026-12-18,2026-12-18,Customer receipts,Receipts,115.74,Pennine Transport
+2026-12-18,2026-12-18,Customer receipts,Receipts,1786.88,Highland Distribution
+2026-12-18,2026-12-18,Customer receipts,Receipts,1964.88,Fenland Fleet
+2026-12-18,2026-12-18,Customer receipts,Receipts,967.98,Metro Express
+2026-12-18,2026-12-18,Customer receipts,Receipts,5042.81,New invoices
+2026-12-18,2026-12-18,Supplier payment run,Suppliers,-15896.0,AP run
+2026-12-21,2026-12-25,Customer receipts,Receipts,389.16,Fenland Parcels
+2026-12-21,2026-12-25,Customer receipts,Receipts,3878.91,Arrow Parcels
+2026-12-21,2026-12-25,Customer receipts,Receipts,3894.54,North Couriers
+2026-12-21,2026-12-25,Customer receipts,Receipts,5042.81,New invoices
+2026-12-22,2026-12-25,HMRC PAYE & NIC,People,-68208.01,HMRC
+2026-12-22,2026-12-25,Customer receipts,Receipts,5042.81,New invoices
+2026-12-23,2026-12-25,Rent (quarter in advance),Premises,-32400.0,Landlord
+2026-12-23,2026-12-25,Customer receipts,Receipts,4288.43,Summit Distribution
+2026-12-23,2026-12-25,Customer receipts,Receipts,1241.52,Metro Fleet
+2026-12-23,2026-12-25,Customer receipts,Receipts,5042.81,New invoices
+2026-12-24,2026-12-25,Payroll (net pay),People,-118980.72,Employees
+2026-12-24,2026-12-25,Customer receipts,Receipts,251.01,Pennine Transport
+2026-12-24,2026-12-25,Customer receipts,Receipts,964.75,Summit Distribution
+2026-12-24,2026-12-25,Customer receipts,Receipts,5042.81,New invoices
+2026-12-29,2027-01-01,Customer receipts,Receipts,1586.29,Orbit Fleet
+2027-01-04,2027-01-08,Customer receipts,Receipts,172.52,Kestrel Parcels
+2027-01-04,2027-01-08,Customer receipts,Receipts,2116.95,Clyde Express
+2027-01-04,2027-01-08,Customer receipts,Receipts,1204.68,North Couriers
+2027-01-04,2027-01-08,Customer receipts,Receipts,21027.15,Summit Fleet
+2027-01-04,2027-01-08,Customer receipts,Receipts,3453.17,Metro Express
+2027-01-04,2027-01-08,Customer receipts,Receipts,4311.6,New invoices
+2027-01-04,2027-01-08,Customer receipts,Receipts,3113.4,New invoices
+2027-01-04,2027-01-08,Hosting & data,Suppliers,-33541.84,Cloud & data providers
+2027-01-04,2027-01-08,Software,Suppliers,-10800.0,SaaS tools
+2027-01-05,2027-01-08,Customer receipts,Receipts,4311.6,New invoices
+2027-01-05,2027-01-08,Customer receipts,Receipts,3113.4,New invoices
+2027-01-06,2027-01-08,Customer receipts,Receipts,4311.6,New invoices
+2027-01-06,2027-01-08,Customer receipts,Receipts,3113.4,New invoices
+2027-01-07,2027-01-08,Customer receipts,Receipts,2766.33,Fenland Parcels
+2027-01-07,2027-01-08,Customer receipts,Receipts,4311.6,New invoices
+2027-01-07,2027-01-08,Customer receipts,Receipts,3113.4,New invoices
+2027-01-08,2027-01-08,Customer receipts,Receipts,4311.6,New invoices
+2027-01-08,2027-01-08,Customer receipts,Receipts,3113.4,New invoices
+2027-01-08,2027-01-08,Supplier payment run,Suppliers,-17322.0,AP run
+2027-01-11,2027-01-15,Customer receipts,Receipts,173.2,Harbour Parcels
+2027-01-11,2027-01-15,Customer receipts,Receipts,3031.98,Orbit Fleet
+2027-01-11,2027-01-15,Customer receipts,Receipts,4311.6,New invoices
+2027-01-11,2027-01-15,Customer receipts,Receipts,3113.4,New invoices
+2027-01-12,2027-01-15,Customer receipts,Receipts,2382.99,Harbour Transport
+2027-01-12,2027-01-15,Customer receipts,Receipts,1680.75,Harbour Parcels
+2027-01-12,2027-01-15,Customer receipts,Receipts,2460.62,North Logistics
+2027-01-12,2027-01-15,Customer receipts,Receipts,4311.6,New invoices
+2027-01-12,2027-01-15,Customer receipts,Receipts,3113.4,New invoices
+2027-01-13,2027-01-15,Customer receipts,Receipts,2117.36,Union Distribution
+2027-01-13,2027-01-15,Customer receipts,Receipts,4311.6,New invoices
+2027-01-13,2027-01-15,Customer receipts,Receipts,3113.4,New invoices
+2027-01-14,2027-01-15,Customer receipts,Receipts,4345.4,Thames Express
+2027-01-14,2027-01-15,Customer receipts,Receipts,1874.12,Kestrel Parcels
+2027-01-14,2027-01-15,Customer receipts,Receipts,4311.6,New invoices
+2027-01-14,2027-01-15,Customer receipts,Receipts,3113.4,New invoices
+2027-01-15,2027-01-15,Insurance (annual),Other,-9000,Insurer
+2027-01-15,2027-01-15,Customer receipts,Receipts,6898.56,New invoices
+2027-01-15,2027-01-15,Customer receipts,Receipts,4981.44,New invoices
+2027-01-15,2027-01-15,Supplier payment run,Suppliers,-17322.0,AP run
+2027-01-18,2027-01-22,Customer receipts,Receipts,1793.36,Peak Parcels
+2027-01-18,2027-01-22,Customer receipts,Receipts,6898.56,New invoices
+2027-01-18,2027-01-22,Customer receipts,Receipts,4981.44,New invoices
+2027-01-19,2027-01-22,Pension,People,-8423.85,Pension provider
+2027-01-19,2027-01-22,Customer receipts,Receipts,6898.56,New invoices
+2027-01-19,2027-01-22,Customer receipts,Receipts,4981.44,New invoices
+2027-01-20,2027-01-22,Customer receipts,Receipts,1932.06,Clyde Haulage
+2027-01-20,2027-01-22,Customer receipts,Receipts,3305.76,Granite Distribution
+2027-01-20,2027-01-22,Customer receipts,Receipts,6898.56,New invoices
+2027-01-20,2027-01-22,Customer receipts,Receipts,4981.44,New invoices
+2027-01-21,2027-01-22,Customer receipts,Receipts,437.82,Kestrel Parcels
+2027-01-21,2027-01-22,Customer receipts,Receipts,1650.79,Meridian Transport
+2027-01-21,2027-01-22,Customer receipts,Receipts,6898.56,New invoices
+2027-01-21,2027-01-22,Customer receipts,Receipts,4981.44,New invoices
+2027-01-22,2027-01-22,HMRC PAYE & NIC,People,-67752.91,HMRC
+2027-01-22,2027-01-22,Customer receipts,Receipts,4930.53,Clyde Deliveries
+2027-01-22,2027-01-22,Customer receipts,Receipts,6898.56,New invoices
+2027-01-22,2027-01-22,Customer receipts,Receipts,4981.44,New invoices
+2027-01-22,2027-01-22,Supplier payment run,Suppliers,-17322.0,AP run
+2027-01-25,2027-01-29,Payroll (net pay),People,-133677.62,Employees
+2027-01-25,2027-01-29,Customer receipts,Receipts,210.02,Harbour Parcels
+2027-01-25,2027-01-29,Customer receipts,Receipts,11910.11,Thames Logistics
+2027-01-25,2027-01-29,Customer receipts,Receipts,1656.72,Kestrel Freight
+2027-01-25,2027-01-29,Customer receipts,Receipts,1563.28,Meridian Transport
+2027-01-25,2027-01-29,Customer receipts,Receipts,6898.56,New invoices
+2027-01-25,2027-01-29,Customer receipts,Receipts,4981.44,New invoices
+2027-01-26,2027-01-29,Customer receipts,Receipts,3035.99,Fenland Fleet
+2027-01-26,2027-01-29,Customer receipts,Receipts,6898.56,New invoices
+2027-01-26,2027-01-29,Customer receipts,Receipts,4981.44,New invoices
+2027-01-27,2027-01-29,Customer receipts,Receipts,6898.56,New invoices
+2027-01-27,2027-01-29,Customer receipts,Receipts,4981.44,New invoices
+2027-01-28,2027-01-29,Customer receipts,Receipts,6898.56,New invoices
+2027-01-28,2027-01-29,Customer receipts,Receipts,4981.44,New invoices
+2027-01-29,2027-01-29,Supplier payment run,Suppliers,-17322.0,AP run
+2027-02-01,2027-02-05,Customer receipts,Receipts,1678.05,New invoices
+2027-02-01,2027-02-05,Customer receipts,Receipts,4490.48,New invoices
+2027-02-01,2027-02-05,Customer receipts,Receipts,3144.16,New invoices
+2027-02-01,2027-02-05,Software,Suppliers,-10800.0,SaaS tools
+2027-02-02,2027-02-05,Customer receipts,Receipts,1678.05,New invoices
+2027-02-02,2027-02-05,Customer receipts,Receipts,4490.48,New invoices
+2027-02-02,2027-02-05,Customer receipts,Receipts,3144.16,New invoices
+2027-02-03,2027-02-05,Customer receipts,Receipts,1678.05,New invoices
+2027-02-03,2027-02-05,Customer receipts,Receipts,4490.48,New invoices
+2027-02-03,2027-02-05,Customer receipts,Receipts,3144.16,New invoices
+2027-02-03,2027-02-05,Hosting & data,Suppliers,-35263.48,Cloud & data providers
+2027-02-04,2027-02-05,Customer receipts,Receipts,1678.05,New invoices
+2027-02-04,2027-02-05,Customer receipts,Receipts,4490.48,New invoices
+2027-02-04,2027-02-05,Customer receipts,Receipts,3144.16,New invoices
+2027-02-05,2027-02-05,Customer receipts,Receipts,1678.05,New invoices
+2027-02-05,2027-02-05,Customer receipts,Receipts,4490.48,New invoices
+2027-02-05,2027-02-05,Customer receipts,Receipts,3144.16,New invoices
+2027-02-05,2027-02-05,Supplier payment run,Suppliers,-17394.0,AP run
+2027-02-05,2027-02-05,VAT (quarter),Tax,-72516.32,HMRC VAT
+2027-02-08,2027-02-12,Customer receipts,Receipts,1678.05,New invoices
+2027-02-08,2027-02-12,Customer receipts,Receipts,4490.48,New invoices
+2027-02-08,2027-02-12,Customer receipts,Receipts,3144.16,New invoices
+2027-02-09,2027-02-12,Customer receipts,Receipts,1678.05,New invoices
+2027-02-09,2027-02-12,Customer receipts,Receipts,4490.48,New invoices
+2027-02-09,2027-02-12,Customer receipts,Receipts,3144.16,New invoices
+2027-02-10,2027-02-12,Customer receipts,Receipts,1678.05,New invoices
+2027-02-10,2027-02-12,Customer receipts,Receipts,4490.48,New invoices
+2027-02-10,2027-02-12,Customer receipts,Receipts,3144.16,New invoices
+2027-02-11,2027-02-12,Customer receipts,Receipts,1678.05,New invoices
+2027-02-11,2027-02-12,Customer receipts,Receipts,4490.48,New invoices
+2027-02-11,2027-02-12,Customer receipts,Receipts,3144.16,New invoices
+2027-02-12,2027-02-12,Customer receipts,Receipts,1678.05,New invoices
+2027-02-12,2027-02-12,Customer receipts,Receipts,4490.48,New invoices
+2027-02-12,2027-02-12,Customer receipts,Receipts,3144.16,New invoices
+2027-02-12,2027-02-12,Supplier payment run,Suppliers,-17394.0,AP run
+2027-02-15,2027-02-19,Customer receipts,Receipts,2684.88,New invoices
+2027-02-15,2027-02-19,Customer receipts,Receipts,7184.77,New invoices
+2027-02-15,2027-02-19,Customer receipts,Receipts,5030.66,New invoices
+2027-02-16,2027-02-19,Customer receipts,Receipts,2684.88,New invoices
+2027-02-16,2027-02-19,Customer receipts,Receipts,7184.77,New invoices
+2027-02-16,2027-02-19,Customer receipts,Receipts,5030.66,New invoices
+2027-02-17,2027-02-19,Customer receipts,Receipts,2684.88,New invoices
+2027-02-17,2027-02-19,Customer receipts,Receipts,7184.77,New invoices
+2027-02-17,2027-02-19,Customer receipts,Receipts,5030.66,New invoices
+2027-02-18,2027-02-19,Customer receipts,Receipts,2684.88,New invoices
+2027-02-18,2027-02-19,Customer receipts,Receipts,7184.77,New invoices
+2027-02-18,2027-02-19,Customer receipts,Receipts,5030.66,New invoices
+2027-02-19,2027-02-19,Pension,People,-9444.23,Pension provider
+2027-02-19,2027-02-19,Customer receipts,Receipts,2684.88,New invoices
+2027-02-19,2027-02-19,Customer receipts,Receipts,7184.77,New invoices
+2027-02-19,2027-02-19,Customer receipts,Receipts,5030.66,New invoices
+2027-02-19,2027-02-19,Supplier payment run,Suppliers,-17394.0,AP run
+2027-02-22,2027-02-26,HMRC PAYE & NIC,People,-76121.98,HMRC
+2027-02-22,2027-02-26,Customer receipts,Receipts,2684.88,New invoices
+2027-02-22,2027-02-26,Customer receipts,Receipts,7184.77,New invoices
+2027-02-22,2027-02-26,Customer receipts,Receipts,5030.66,New invoices
+2027-02-23,2027-02-26,Customer receipts,Receipts,2684.88,New invoices
+2027-02-23,2027-02-26,Customer receipts,Receipts,7184.77,New invoices
+2027-02-23,2027-02-26,Customer receipts,Receipts,5030.66,New invoices
+2027-02-24,2027-02-26,Customer receipts,Receipts,2684.88,New invoices
+2027-02-24,2027-02-26,Customer receipts,Receipts,7184.77,New invoices
+2027-02-24,2027-02-26,Customer receipts,Receipts,5030.66,New invoices
+2027-02-25,2027-02-26,Payroll (net pay),People,-142624.28,Employees
+2027-02-25,2027-02-26,Customer receipts,Receipts,2684.88,New invoices
+2027-02-25,2027-02-26,Customer receipts,Receipts,7184.77,New invoices
+2027-02-25,2027-02-26,Customer receipts,Receipts,5030.66,New invoices
+2027-02-26,2027-02-26,Customer receipts,Receipts,2684.88,New invoices
+2027-02-26,2027-02-26,Customer receipts,Receipts,7184.77,New invoices
+2027-02-26,2027-02-26,Customer receipts,Receipts,5030.66,New invoices
+2027-02-26,2027-02-26,Supplier payment run,Suppliers,-17394.0,AP run

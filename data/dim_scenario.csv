@@ -1,0 +1,4 @@
+scenario,description,sort_order
+Base,"Board-approved plan: 13-20 new customers a month, logo churn 1.9%",1
+Downside,"Sales slow to 10-12 a month, logo churn rises to 2.8%",2
+Upside,"Sales reach 27 a month, logo churn improves to 1.3%",3

@@ -1,0 +1,182 @@
+// =====================================================================
+// Startup Cash, Runway & Working Capital - DAX measures
+// Model: fact_monthly -> dim_date, dim_scenario (one row per month per scenario, actuals repeated in each scenario)
+//        fact_cash_daily (13-week base case), fact_ar_open, fact_ap_open (open items at 30 Nov 2026)
+// Use dim_scenario[scenario] as a single-select slicer.
+// Load: Power BI Desktop > DAX query view > paste > Run > "Update model with changes".
+// =====================================================================
+
+DEFINE
+
+// ---------- dates and constants ----------
+MEASURE _Measures[Last Actual Date] =
+    CALCULATE ( MAX ( dim_date[date] ), REMOVEFILTERS ( dim_date ), dim_date[is_actual] = 1 )
+
+MEASURE _Measures[Min Cash Buffer] = 300000
+
+// ---------- cash ----------
+MEASURE _Measures[Closing Cash] =
+    SUM ( fact_monthly[closing_cash] )            // use with a month on the axis or a single month selected
+
+MEASURE _Measures[Cash Today] =
+    CALCULATE ( [Closing Cash], REMOVEFILTERS ( dim_date ), dim_date[date] = [Last Actual Date] )
+
+MEASURE _Measures[Net Burn] =
+    SUM ( fact_monthly[net_burn] )
+
+MEASURE _Measures[Underlying Burn] =             // excludes R&D tax credits (lumpy) and funding
+    SUM ( fact_monthly[underlying_burn] )
+
+MEASURE _Measures[Gross Burn] =
+    SUM ( fact_monthly[gross_burn] )
+
+MEASURE _Measures[Burn 3M Avg] =
+    VAR d = [Last Actual Date]
+    RETURN CALCULATE ( AVERAGEX ( VALUES ( dim_date[date] ), [Underlying Burn] ),
+                       REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -3, MONTH ) )
+
+MEASURE _Measures[Zero Cash Date] =
+    VAR d = [Last Actual Date]
+    RETURN MINX ( FILTER ( ALL ( dim_date[date] ), dim_date[date] > d && CALCULATE ( [Closing Cash] ) < 0 ), dim_date[date] )
+
+MEASURE _Measures[Buffer Breach Date] =
+    VAR d = [Last Actual Date]
+    RETURN MINX ( FILTER ( ALL ( dim_date[date] ), dim_date[date] > d && CALCULATE ( [Closing Cash] ) < [Min Cash Buffer] ), dim_date[date] )
+
+// Months of runway from 30 Nov 2026. Inside the horizon: interpolate in the month cash turns negative.
+// Beyond the horizon: extend at the average underlying burn of the last forecast quarter.
+MEASURE _Measures[Runway Months] =
+    VAR d    = [Last Actual Date]
+    VAR z    = [Zero Cash Date]
+    VAR endD = CALCULATE ( MAX ( dim_date[date] ), REMOVEFILTERS ( dim_date ) )
+    VAR prevCash = CALCULATE ( [Closing Cash], REMOVEFILTERS ( dim_date ), dim_date[date] = EDATE ( z, -1 ) )
+    VAR zCash    = CALCULATE ( [Closing Cash], REMOVEFILTERS ( dim_date ), dim_date[date] = z )
+    VAR inside   = DATEDIFF ( d, z, MONTH ) - 1 + DIVIDE ( prevCash, prevCash - zCash )
+    VAR endCash  = CALCULATE ( [Closing Cash], REMOVEFILTERS ( dim_date ), dim_date[date] = endD )
+    VAR endBurn  = CALCULATE ( AVERAGEX ( VALUES ( dim_date[date] ), [Underlying Burn] ),
+                               REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], endD, -3, MONTH ) )
+    VAR beyond   = DATEDIFF ( d, endD, MONTH ) + DIVIDE ( endCash, endBurn )
+    RETURN IF ( NOT ISBLANK ( z ), inside, IF ( endBurn > 0, beyond, BLANK () ) )
+
+MEASURE _Measures[Runway Label] =
+    VAR m = [Runway Months]
+    RETURN IF ( ISBLANK ( m ), "Cash-generative", IF ( m > 36, "36+ months", FORMAT ( m, "0.0" ) & " months" ) )
+
+// Month cash runs out: inside the horizon, the first negative month; beyond it, extended at the last quarter's burn
+MEASURE _Measures[Cash-out Date] =
+    VAR z    = [Zero Cash Date]
+    VAR endD = CALCULATE ( MAX ( dim_date[date] ), REMOVEFILTERS ( dim_date ) )
+    VAR endCash = CALCULATE ( [Closing Cash], REMOVEFILTERS ( dim_date ), dim_date[date] = endD )
+    VAR endBurn = CALCULATE ( AVERAGEX ( VALUES ( dim_date[date] ), [Underlying Burn] ),
+                              REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], endD, -3, MONTH ) )
+    RETURN IF ( NOT ISBLANK ( z ), z, IF ( endBurn > 0, EDATE ( endD, ROUNDUP ( DIVIDE ( endCash, endBurn ), 0 ) ), BLANK () ) )
+
+// Start fundraising early enough to close before the buffer is hit (6-month process),
+// or 9 months before cash-out if the buffer is never breached in the horizon.
+MEASURE _Measures[Raise By Date] =
+    VAR b = [Buffer Breach Date]
+    VAR c = [Cash-out Date]
+    RETURN IF ( NOT ISBLANK ( b ), EDATE ( b, -6 ), IF ( NOT ISBLANK ( c ), EDATE ( c, -9 ), BLANK () ) )
+
+MEASURE _Measures[Cash Dec 2027] =
+    CALCULATE ( [Closing Cash], REMOVEFILTERS ( dim_date ), dim_date[date] = DATE ( 2027, 12, 1 ) )
+
+MEASURE _Measures[Lowest Forecast Cash] =
+    VAR d = [Last Actual Date]
+    RETURN MINX ( FILTER ( ALL ( dim_date[date] ), dim_date[date] > d ), CALCULATE ( [Closing Cash] ) )
+
+// ---------- SaaS metrics (selected month; default = last actual) ----------
+MEASURE _Measures[MRR] = SUM ( fact_monthly[mrr_close] )
+MEASURE _Measures[ARR] = [MRR] * 12
+MEASURE _Measures[ARR Today] =
+    CALCULATE ( [ARR], REMOVEFILTERS ( dim_date ), dim_date[date] = [Last Actual Date] )
+
+MEASURE _Measures[ARR Growth YoY] =
+    VAR d = MAX ( dim_date[date] )
+    RETURN DIVIDE ( [ARR], CALCULATE ( [ARR], REMOVEFILTERS ( dim_date ), dim_date[date] = EDATE ( d, -12 ) ) ) - 1
+
+MEASURE _Measures[Customers] = SUM ( fact_monthly[customers_close] )
+MEASURE _Measures[New Customers] = SUM ( fact_monthly[new_customers] )
+
+MEASURE _Measures[New MRR] = SUM ( fact_monthly[new_mrr] )
+MEASURE _Measures[Expansion MRR] = SUM ( fact_monthly[expansion_mrr] )
+MEASURE _Measures[Contraction MRR] = - SUM ( fact_monthly[contraction_mrr] )
+MEASURE _Measures[Churned MRR] = - SUM ( fact_monthly[churned_mrr] )
+
+MEASURE _Measures[Logo Churn %] =
+    DIVIDE ( SUM ( fact_monthly[churned_customers] ), SUM ( fact_monthly[customers_open] ) )
+
+// 12-month net revenue retention, compounded from the monthly MRR bridge
+MEASURE _Measures[NRR 12M] =
+    VAR d = MAX ( dim_date[date] )
+    RETURN PRODUCTX ( CALCULATETABLE ( VALUES ( dim_date[date] ), REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -12, MONTH ) ),
+             CALCULATE ( 1 + DIVIDE ( SUM ( fact_monthly[expansion_mrr] ) - SUM ( fact_monthly[contraction_mrr] ) - SUM ( fact_monthly[churned_mrr] ),
+                                     SUM ( fact_monthly[mrr_open] ) ) ) )
+
+MEASURE _Measures[GRR 12M] =
+    VAR d = MAX ( dim_date[date] )
+    RETURN PRODUCTX ( CALCULATETABLE ( VALUES ( dim_date[date] ), REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -12, MONTH ) ),
+             CALCULATE ( 1 - DIVIDE ( SUM ( fact_monthly[contraction_mrr] ) + SUM ( fact_monthly[churned_mrr] ), SUM ( fact_monthly[mrr_open] ) ) ) )
+
+// Net burn / net new ARR over the last quarter (< 1x is efficient)
+MEASURE _Measures[Burn Multiple] =
+    VAR d = MAX ( dim_date[date] )
+    VAR burn = CALCULATE ( [Underlying Burn], REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -3, MONTH ) )
+    VAR newARR = [ARR] - CALCULATE ( [ARR], REMOVEFILTERS ( dim_date ), dim_date[date] = EDATE ( d, -3 ) )
+    RETURN DIVIDE ( burn, newARR )
+
+MEASURE _Measures[CAC] =
+    VAR d = MAX ( dim_date[date] )
+    RETURN DIVIDE ( CALCULATE ( SUM ( fact_monthly[sales_marketing_cost] ), REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -3, MONTH ) ),
+                    CALCULATE ( [New Customers], REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -3, MONTH ) ) )
+
+MEASURE _Measures[Gross Margin %] =
+    DIVIDE ( SUM ( fact_monthly[revenue] ) - SUM ( fact_monthly[cogs] ), SUM ( fact_monthly[revenue] ) )
+
+MEASURE _Measures[CAC Payback Months] =
+    DIVIDE ( [CAC], DIVIDE ( [MRR], [Customers] ) * [Gross Margin %] )
+
+MEASURE _Measures[Rule of 40] =
+    VAR d = MAX ( dim_date[date] )
+    VAR rev12 = CALCULATE ( SUM ( fact_monthly[revenue] ), REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -12, MONTH ) )
+    VAR fcf12 = - CALCULATE ( [Underlying Burn], REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -12, MONTH ) )
+    RETURN [ARR Growth YoY] + DIVIDE ( fcf12, rev12 )
+
+// ---------- working capital ----------
+MEASURE _Measures[Receivables] = SUM ( fact_monthly[ar] )
+MEASURE _Measures[Payables] = SUM ( fact_monthly[ap] )
+MEASURE _Measures[Deferred Revenue] = SUM ( fact_monthly[deferred_revenue] )
+
+MEASURE _Measures[DSO] =
+    VAR d = MAX ( dim_date[date] )
+    RETURN DIVIDE ( [Receivables], CALCULATE ( SUM ( fact_monthly[billings_incl_vat] ), REMOVEFILTERS ( dim_date ), DATESINPERIOD ( dim_date[date], d, -3, MONTH ) ) ) * 91
+
+MEASURE _Measures[Open AR] = SUM ( fact_ar_open[amount] )
+MEASURE _Measures[AR Overdue 30+] = CALCULATE ( [Open AR], fact_ar_open[days_overdue] > 30 )
+MEASURE _Measures[AR Overdue %] = DIVIDE ( [AR Overdue 30+], [Open AR] )
+MEASURE _Measures[Open AP] = SUM ( fact_ap_open[amount] )
+
+// ---------- 13-week cash flow (base case, from daily cash events) ----------
+MEASURE _Measures[Cash Flow] = SUM ( fact_cash_daily[amount] )
+
+MEASURE _Measures[Opening Cash 13W] =
+    CALCULATE ( SUM ( fact_monthly[closing_cash] ), REMOVEFILTERS ( dim_date ), REMOVEFILTERS ( dim_scenario ),
+                fact_monthly[scenario] = "Base", dim_date[date] = DATE ( 2026, 11, 1 ) )
+
+MEASURE _Measures[Weekly Closing Cash] =
+    VAR w = MAX ( fact_cash_daily[week_ending] )
+    RETURN [Opening Cash 13W] + CALCULATE ( [Cash Flow], REMOVEFILTERS ( fact_cash_daily ), fact_cash_daily[week_ending] <= w )
+
+MEASURE _Measures[Weekly Headroom] = [Weekly Closing Cash] - [Min Cash Buffer]
+
+// ---------- board commentary ----------
+MEASURE _Measures[Runway Headline] =
+    "Cash " & FORMAT ( [Cash Today], "£#,##0" ) & " · burn " & FORMAT ( [Burn 3M Avg], "£#,##0" ) & "/month · runway "
+        & [Runway Label] & IF ( NOT ISBLANK ( [Buffer Breach Date] ), " · buffer breached " & FORMAT ( [Buffer Breach Date], "mmm yyyy" ), "" )
+        & IF ( NOT ISBLANK ( [Raise By Date] ), " · start raise by " & FORMAT ( [Raise By Date], "mmm yyyy" ), "" )
+
+// Check: select each scenario; values should match BUILD_GUIDE.md
+EVALUATE
+    ADDCOLUMNS ( VALUES ( dim_scenario[scenario] ),
+        "Cash Today", [Cash Today], "Runway", [Runway Months], "Buffer breach", [Buffer Breach Date],
+        "Cash Dec 2027", [Cash Dec 2027], "ARR Today", [ARR Today] )

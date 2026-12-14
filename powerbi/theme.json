@@ -1,0 +1,39 @@
+{
+  "name": "Startup Cash & Runway",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#F2A600", "#EE7FAC", "#008A17", "#6A4CE2", "#EC4647"],
+  "background": "#FFFFFF",
+  "foreground": "#191919",
+  "tableAccent": "#1F3864",
+  "good": "#006C10",
+  "neutral": "#9C9C9C",
+  "bad": "#B42324",
+  "maximum": "#1B64BE",
+  "center": "#EFEFEF",
+  "minimum": "#DC3C3D",
+  "textClasses": {
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#666666"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#191919"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#191919"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#191919"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [{"show": true, "color": {"solid": {"color": "#E3E5E8"}}, "radius": 10}],
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}}],
+        "visualHeader": [{"show": false}]
+      }
+    },
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F6F7F9"}}, "transparency": 0}]}},
+    "waterfallChart": {
+      "*": {
+        "sentimentColors": [{
+          "increaseFill": {"solid": {"color": "#1B64BE"}},
+          "decreaseFill": {"solid": {"color": "#DC3C3D"}},
+          "totalFill": {"solid": {"color": "#9C9C9C"}}
+        }]
+      }
+    },
+    "lineChart": {"*": {"lineStyles": [{"strokeWidth": 2}]}}
+  }
+}
